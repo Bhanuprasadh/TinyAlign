@@ -57,15 +57,10 @@ def main() -> None:
     print(f"Uniform baseline loss : {baseline:.6f}")
     print(f"Computed loss         : {computed_loss:.6f}")
     print(f"Perplexity            : {perplexity(baseline):.6f}")
-    print(
-        "Bits per character    : "
-        f"{bits_per_character(baseline):.6f}"
-    )
+    print(f"Bits per character    : {bits_per_character(baseline):.6f}")
 
     if not np.isclose(baseline, computed_loss):
-        raise RuntimeError(
-            "Cross-entropy verification failed."
-        )
+        raise RuntimeError("Cross-entropy verification failed.")
 
     print("\n[STATUS]")
     print("Environment verification: PASSED")

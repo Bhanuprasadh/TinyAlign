@@ -1,0 +1,8 @@
+dataset,split,size,unit
+Shakespeare,Train,300000,characters
+Shakespeare,Held-out,30000,characters
+Alpaca,Train,150000,characters
+Alpaca,Validation,20000,characters
+Alpaca,Test,30000,characters
+TruthfulQA,Train,500,pairs
+TruthfulQA,Test,290,pairs
