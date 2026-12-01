@@ -1,0 +1,41 @@
+{
+    "parameter_count": 25625,
+    "parameter_bytes": 102500,
+    "initial_loss": 4.577521427817967,
+    "gradient_check": {
+        "loss": 4.577521435121702,
+        "parameters": {
+            "E": {
+                "checked_elements": 40,
+                "max_absolute_error": 9.102564708929339e-11,
+                "max_relative_error": 1.1831630035133721e-08,
+                "passed": true
+            },
+            "W1": {
+                "checked_elements": 20,
+                "max_absolute_error": 9.338490275664045e-11,
+                "max_relative_error": 4.5876792414487563e-07,
+                "passed": true
+            },
+            "b1": {
+                "checked_elements": 20,
+                "max_absolute_error": 7.134256206631218e-11,
+                "max_relative_error": 4.3893745761275435e-09,
+                "passed": true
+            },
+            "W2": {
+                "checked_elements": 20,
+                "max_absolute_error": 1.5512159129226584e-10,
+                "max_relative_error": 3.842932439968568e-06,
+                "passed": true
+            },
+            "b2": {
+                "checked_elements": 20,
+                "max_absolute_error": 9.516591334413071e-11,
+                "max_relative_error": 4.668927507320344e-09,
+                "passed": true
+            }
+        },
+        "passed": true
+    }
+}

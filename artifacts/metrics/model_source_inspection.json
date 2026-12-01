@@ -1,0 +1,119 @@
+{
+    "filename": "tinylm.py",
+    "sha256": "f7f87d7510d4f4867f49c0183543d067f5f2795bd3d6738c159ce3ad0c274a56",
+    "source_lines": 347,
+    "imports": [
+        "from dataclasses import dataclass",
+        "import numpy as np",
+        "from tinyalign.tokenizer import VOCAB_SIZE"
+    ],
+    "constants": [],
+    "classes": [
+        {
+            "name": "ModelConfig",
+            "line": 11,
+            "docstring": "TinyLM architecture configuration.",
+            "methods": [
+                {
+                    "name": "__post_init__",
+                    "signature": "__post_init__(self)",
+                    "line": 21,
+                    "docstring": null
+                }
+            ]
+        },
+        {
+            "name": "TinyLM",
+            "line": 73,
+            "docstring": "Fixed-context character-level neural language model.",
+            "methods": [
+                {
+                    "name": "__init__",
+                    "signature": "__init__(self, config: ModelConfig | None=None)",
+                    "line": 76,
+                    "docstring": null
+                },
+                {
+                    "name": "parameter_count",
+                    "signature": "parameter_count(self)",
+                    "line": 118,
+                    "docstring": "Return total model parameter count."
+                },
+                {
+                    "name": "parameter_bytes",
+                    "signature": "parameter_bytes(self)",
+                    "line": 123,
+                    "docstring": "Return parameter storage in bytes."
+                },
+                {
+                    "name": "_validate_inputs",
+                    "signature": "_validate_inputs(self, contexts: np.ndarray)",
+                    "line": 128,
+                    "docstring": "Validate context token IDs."
+                },
+                {
+                    "name": "_validate_targets",
+                    "signature": "_validate_targets(self, targets: np.ndarray, batch_size: int)",
+                    "line": 153,
+                    "docstring": "Validate target token IDs."
+                },
+                {
+                    "name": "forward",
+                    "signature": "forward(self, contexts: np.ndarray, return_cache: bool=False)",
+                    "line": 173,
+                    "docstring": "Compute next-character logits."
+                },
+                {
+                    "name": "backward",
+                    "signature": "backward(self, grad_logits: np.ndarray, cache: dict)",
+                    "line": 203,
+                    "docstring": "Backpropagate an arbitrary logit gradient."
+                },
+                {
+                    "name": "loss",
+                    "signature": "loss(self, contexts: np.ndarray, targets: np.ndarray)",
+                    "line": 260,
+                    "docstring": "Compute mean next-character cross-entropy."
+                },
+                {
+                    "name": "loss_and_gradients",
+                    "signature": "loss_and_gradients(self, contexts: np.ndarray, targets: np.ndarray)",
+                    "line": 280,
+                    "docstring": "Compute cross-entropy and analytical gradients."
+                },
+                {
+                    "name": "state_dict",
+                    "signature": "state_dict(self)",
+                    "line": 316,
+                    "docstring": "Return independent copies of model parameters."
+                },
+                {
+                    "name": "load_state_dict",
+                    "signature": "load_state_dict(self, state: dict[str, np.ndarray])",
+                    "line": 321,
+                    "docstring": "Restore a validated parameter state."
+                },
+                {
+                    "name": "clone",
+                    "signature": "clone(self)",
+                    "line": 340,
+                    "docstring": "Create an independent copy of the model."
+                }
+            ]
+        }
+    ],
+    "functions": [
+        {
+            "name": "xavier_uniform",
+            "signature": "xavier_uniform(rng: np.random.Generator, fan_in: int, fan_out: int, dtype: np.dtype)",
+            "line": 38,
+            "docstring": "Xavier uniform weight initialisation."
+        },
+        {
+            "name": "log_softmax",
+            "signature": "log_softmax(logits: np.ndarray)",
+            "line": 55,
+            "docstring": "Numerically stable log-softmax."
+        }
+    ]
+}

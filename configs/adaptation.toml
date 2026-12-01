@@ -1,0 +1,30 @@
+[experiment]
+name = "alpaca_adaptation"
+seed = 42
+
+[data]
+train_file = "data/processed/alpaca_train.txt"
+validation_file = "data/processed/alpaca_validation.txt"
+test_file = "data/processed/alpaca_test.txt"
+original_domain_file = "data/processed/shakespeare_heldout.txt"
+
+[full_finetuning]
+epochs = 10
+learning_rate = 0.002
+
+[lora]
+epochs = 10
+learning_rate = 0.005
+ranks = [2, 4, 8, 16]
+freeze_base = true
+
+[extended_training]
+total_epochs = 30
+
+[evaluation]
+selection_metric = "validation_loss"
+selection_mode = "min"
+
+[checkpoint]
+directory = "artifacts/checkpoints/adaptation"
+save_each_epoch = true

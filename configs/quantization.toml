@@ -1,0 +1,18 @@
+[experiment]
+name = "low_bit_quantization"
+
+[quantization]
+bits = [8, 4, 2]
+granularity = "per_output_channel"
+
+[data]
+test_file = "data/processed/alpaca_test.txt"
+
+[evaluation]
+report_test_loss = true
+report_loss_delta = true
+report_compression_ratio = true
+report_storage_bytes = true
+
+[output]
+directory = "artifacts/checkpoints/quantized"

@@ -1,0 +1,27 @@
+[experiment]
+name = "truthfulqa_dpo"
+seed = 42
+
+[data]
+train_file = "data/processed/truthfulqa_train.jsonl"
+test_file = "data/processed/truthfulqa_test.jsonl"
+
+[reference]
+adaptation_rank = 4
+merge_adapter = true
+freeze_reference = true
+
+[training]
+rank = 4
+beta = 0.5
+epochs = 8
+batch_size = 8
+
+[evaluation]
+reward_accuracy = true
+plain_accuracy = true
+mean_reward_margin = true
+
+[checkpoint]
+directory = "artifacts/checkpoints/dpo"
+save_each_epoch = true

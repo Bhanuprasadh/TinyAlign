@@ -1,0 +1,40 @@
+[experiment]
+name = "shakespeare_base"
+seed = 42
+
+[model]
+vocab_size = 97
+context_length = 8
+embedding_dim = 24
+hidden_dim = 80
+dtype = "float32"
+
+[data]
+train_file = "data/processed/shakespeare_train.txt"
+heldout_file = "data/processed/shakespeare_heldout.txt"
+transfer_test_file = "data/processed/alpaca_test.txt"
+
+[training]
+epochs = 8
+batch_size = 256
+learning_rate = 0.001
+optimizer = "adam"
+shuffle = true
+
+[optimizer]
+beta1 = 0.9
+beta2 = 0.999
+epsilon = 1e-8
+
+[evaluation]
+vocab_size = 97
+batch_size = 1024
+evaluate_each_epoch = true
+
+[checkpoint]
+directory = "artifacts/checkpoints/base"
+save_each_epoch = true
+
+[logging]
+directory = "artifacts/logs"
+metrics_file = "task02_base_training.csv"
