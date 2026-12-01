@@ -44,3 +44,9 @@ artifacts/checkpoints/*
 # Temporary files
 *.tmp
 *.bak
+
+
+# Processed datasets
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/dataset_metadata.json

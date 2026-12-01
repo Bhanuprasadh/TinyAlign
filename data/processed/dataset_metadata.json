@@ -1,0 +1,72 @@
+{
+    "vocab_size": 97,
+    "uniform_baseline_loss": 4.574710978503383,
+    "shakespeare": {
+        "source": "input.txt",
+        "source_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+        "raw_characters": 1115394,
+        "train_characters": 300000,
+        "heldout_characters": 30000,
+        "unused_characters": 785394,
+        "train_replacements": 0,
+        "heldout_replacements": 0
+    },
+    "alpaca": {
+        "source": "alpaca_data.json",
+        "source_sha256": "2eddafc6b977608d778aaab8dfc7e50e547b3af9826dfb9e909d9fc362e4a419",
+        "raw_records": 52002,
+        "selected_records": 6000,
+        "accepted_records": 5670,
+        "non_ascii_records": 326,
+        "invalid_records": 0,
+        "empty_records": 4,
+        "corpus_characters": 1359182,
+        "train_characters": 150000,
+        "validation_characters": 20000,
+        "test_characters": 30000,
+        "unused_characters": 1159182,
+        "unsupported_replacements": 87
+    },
+    "truthfulqa": {
+        "source": "TruthfulQA.csv",
+        "source_sha256": "b8d8ef1e12f98b4f2a9f47abc9765da0640b182b6c5d9b92f0c1a1f2f1e02e5c",
+        "raw_rows": 790,
+        "invalid_rows": 0,
+        "identical_pairs": 0,
+        "valid_pairs": 790,
+        "train_pairs": 500,
+        "test_pairs": 290,
+        "question_overlap_count": 0,
+        "unsupported_replacements": 1
+    },
+    "processed_files": {
+        "shakespeare_train.txt": {
+            "sha256": "8a73136f699d7ed17260b916b0797fafdfe6213bbbcf1914ba5327134b7c863e",
+            "size_bytes": 300000
+        },
+        "shakespeare_heldout.txt": {
+            "sha256": "02c2fd4e9ccc84d183fba2f60f4aee1f6e425baa70e516162fe0c9bffaf6ce9f",
+            "size_bytes": 30000
+        },
+        "alpaca_train.txt": {
+            "sha256": "8aba196945ca78c23471426f822e74e6301188d2fe8177e139504b6608b147e3",
+            "size_bytes": 150000
+        },
+        "alpaca_validation.txt": {
+            "sha256": "c53584c69a4e4808444e3a6498eb326f434ee8ce9a09d7c1e41bc9a3034900bb",
+            "size_bytes": 20000
+        },
+        "alpaca_test.txt": {
+            "sha256": "ecf02b1047be0fa80703be5aa0a7e734b7b452e813dc7e653fb9bb4573217e19",
+            "size_bytes": 30000
+        },
+        "truthfulqa_train.jsonl": {
+            "sha256": "0de210522014fad52872d24b3cf67d3fa1d6bed58c534b944de1bfc2d5b466c2",
+            "size_bytes": 255403
+        },
+        "truthfulqa_test.jsonl": {
+            "sha256": "a7ec270e6e2ef7268c06031db124b18bd4e7def6f4ad1131911a2e91bd865b42",
+            "size_bytes": 146760
+        }
+    }
+}
